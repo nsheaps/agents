@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.207](https://github.com/nsheaps/agents/compare/v0.3.206...v0.3.207) (2026-12-08)
+
+### Maintenance
+
+* **deps:** update node.js to v26.14.0 ([#416](https://github.com/nsheaps/agents/issues/416)) ([e787f1d](https://github.com/nsheaps/agents/commit/e787f1dde41b479ebf05562df589b7ae4f9cc008)), references [#8203](https://github.com/nsheaps/agents/issues/8203)
+
 ## [0.3.206](https://github.com/nsheaps/agents/compare/v0.3.205...v0.3.206) (2026-12-07)
 
 ### Maintenance
