@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.209](https://github.com/nsheaps/agents/compare/v0.3.208...v0.3.209) (2026-12-10)
+
+### Maintenance
+
+* **deps:** update dependency pipx:litellm to v1.108.4 ([#418](https://github.com/nsheaps/agents/issues/418)) ([8f8321b](https://github.com/nsheaps/agents/commit/8f8321b6d19a302428254c9894e6f47c72afa3ce))
+
 ## [0.3.208](https://github.com/nsheaps/agents/compare/v0.3.207...v0.3.208) (2026-12-08)
 
 ### Maintenance
