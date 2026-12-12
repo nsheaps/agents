@@ -236,7 +236,7 @@ runs:
     #   https://docs.claude.com/en/docs/claude-code/hooks
     - name: Build prompt
       id: prompt
-      uses: nsheaps/ai-mktpl/.github/actions/interpolate-prompt@0c8b7002e8b20820dbd6b167ca86bee1ea8eae88 # main
+      uses: nsheaps/ai-mktpl/.github/actions/interpolate-prompt@ee17b9e82659da7bcf8757e9064cd85403a802ae # main
       with:
         template-file: ${{ env.PROMPT_TEMPLATE }}
 
