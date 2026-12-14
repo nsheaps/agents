@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.212](https://github.com/nsheaps/agents/compare/v0.3.211...v0.3.212) (2026-12-14)
+
+### Maintenance
+
+* **deps:** update dependency tilt to v0.37.9 ([#421](https://github.com/nsheaps/agents/issues/421)) ([b764f6c](https://github.com/nsheaps/agents/commit/b764f6cdbf1c884db00b8918ff82ad1d83f9eb5b))
+
 ## [0.3.211](https://github.com/nsheaps/agents/compare/v0.3.210...v0.3.211) (2026-12-12)
 
 ### Maintenance
