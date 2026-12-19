@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.215](https://github.com/nsheaps/agents/compare/v0.3.214...v0.3.215) (2026-12-19)
+
+### Maintenance
+
+* **deps:** update all patch updates ([#424](https://github.com/nsheaps/agents/issues/424)) ([65f42d1](https://github.com/nsheaps/agents/commit/65f42d1c5c160481360310a312c169150554f741))
+
 ## [0.3.214](https://github.com/nsheaps/agents/compare/v0.3.213...v0.3.214) (2026-12-18)
 
 ### Maintenance
