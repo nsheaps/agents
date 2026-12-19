@@ -3,13 +3,13 @@
 
 [tools]
 jq = "1.8.2"
-bun = "1.4.4"
+bun = "1.4.5"
 node = "26.15.0"
 # npm's postinstall script fetches the native binary; mise's npm backend
 # ignores lifecycle scripts by default, so allow_builds explicitly approves
 # this package's postinstall to let that download run.
 "npm:@anthropic-ai/claude-code" = { version = "2.1.128", allow_builds = ["@anthropic-ai/claude-code"] }
-"pipx:litellm" = { version = "1.110.0", extras = "proxy" }
+"pipx:litellm" = { version = "1.110.1", extras = "proxy" }
 tilt = "0.37.9"
 
 # nx is installed via bun (root devDependency). Every fan-out task below is
